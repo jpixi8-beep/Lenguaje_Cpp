@@ -1,8 +1,6 @@
 
 # Fundamentos Básicos de C++
 
-<details><summary>Marco Teórico</summary>
-
 <details><summary>1. Introducción a C++</summary>
 
 ## Historia de C++ y diferencias con C  
@@ -707,12 +705,8 @@ La mejor manera de aprender es practicando. Crea pequeños proyectos o ejercicio
 
 Llevar un registro de los errores que encuentras y cómo los solucionaste es una excelente práctica. Te ayudará a no cometer los mismos errores dos veces y a construir una base de conocimiento personal.
 
----
 
 </details>
 
 </details>
 
-</details>
-
----
